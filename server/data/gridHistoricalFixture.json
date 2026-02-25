@@ -1,0 +1,276 @@
+{
+  "meta": {
+    "dataset": "GRID-historical-demo-fixture",
+    "notes": "Deterministic, static dataset for GameSense OS development. This is a demo fixture shaped like GRID-style entities (series/teams/players) plus decision telemetry required by the decision-volatility metrics.",
+    "generatedAt": "2026-02-03T00:00:00Z"
+  },
+  "matches": [
+    {
+      "id": "demo-c9-g2-001",
+      "title": { "nameShortened": "VCT" },
+      "tournament": { "nameShortened": "Scrim Block" },
+      "startTimeScheduled": "2026-02-02T20:00:00Z",
+      "format": { "nameShortened": "Bo3" },
+      "map": "Ascent",
+      "teams": [
+        { "baseInfo": { "name": "Cloud9" } },
+        { "baseInfo": { "name": "G2 Esports" } }
+      ],
+      "players": [
+        { "id": "c9-1", "nickname": "C9_A1", "team": "Cloud9", "role": "Initiator" },
+        { "id": "c9-2", "nickname": "C9_A2", "team": "Cloud9", "role": "Duelist" },
+        { "id": "c9-3", "nickname": "C9_A3", "team": "Cloud9", "role": "Controller" },
+        { "id": "c9-4", "nickname": "C9_A4", "team": "Cloud9", "role": "Sentinel" },
+        { "id": "c9-5", "nickname": "C9_A5", "team": "Cloud9", "role": "Flex" },
+        { "id": "g2-1", "nickname": "G2_B1", "team": "G2 Esports", "role": "Initiator" },
+        { "id": "g2-2", "nickname": "G2_B2", "team": "G2 Esports", "role": "Duelist" },
+        { "id": "g2-3", "nickname": "G2_B3", "team": "G2 Esports", "role": "Controller" },
+        { "id": "g2-4", "nickname": "G2_B4", "team": "G2 Esports", "role": "Sentinel" },
+        { "id": "g2-5", "nickname": "G2_B5", "team": "G2 Esports", "role": "Flex" }
+      ],
+      "macroReview": {
+        "strategyAssumptions": [
+          {
+            "name": "Mid control is uncontested after 0:25",
+            "assumptionWeight": 0.7,
+            "failureProbability": 0.45,
+            "cascadeFactor": 1.2
+          },
+          {
+            "name": "Retake utility is available every post-plant",
+            "assumptionWeight": 0.6,
+            "failureProbability": 0.35,
+            "cascadeFactor": 1.1
+          }
+        ]
+      },
+      "playerTelemetry": {
+        "c9-1": {
+          "decisions": [
+            {
+              "id": "c9-1-d1",
+              "timestamp": 35,
+              "round": 2,
+              "decisionType": "Early info contest",
+              "contextSummary": "Took mid info with partial utility",
+              "probabilityOfSuccess": 0.62,
+              "reward": 1.0,
+              "volatility": 0.35,
+              "fragility": 0.45,
+              "pressure": 0.25,
+              "riskCost": 0.22,
+              "alignedWithPlan": true
+            },
+            {
+              "id": "c9-1-d2",
+              "timestamp": 112,
+              "round": 5,
+              "decisionType": "Re-contest after loss",
+              "contextSummary": "Re-peeked into known angle during low buy",
+              "probabilityOfSuccess": 0.34,
+              "reward": 1.3,
+              "volatility": 0.78,
+              "fragility": 0.82,
+              "pressure": 0.85,
+              "riskCost": 0.75,
+              "alignedWithPlan": false
+            },
+            {
+              "id": "c9-1-d3",
+              "timestamp": 138,
+              "round": 6,
+              "decisionType": "Late rotate call",
+              "contextSummary": "Rotated after contact without confirming spike",
+              "probabilityOfSuccess": 0.41,
+              "reward": 1.1,
+              "volatility": 0.62,
+              "fragility": 0.7,
+              "pressure": 0.8,
+              "riskCost": 0.55,
+              "alignedWithPlan": false
+            },
+            {
+              "id": "c9-1-d4",
+              "timestamp": 205,
+              "round": 9,
+              "decisionType": "Stabilize + delay",
+              "contextSummary": "Held space and waited for utility cycle",
+              "probabilityOfSuccess": 0.66,
+              "reward": 0.9,
+              "volatility": 0.3,
+              "fragility": 0.35,
+              "pressure": 0.5,
+              "riskCost": 0.18,
+              "alignedWithPlan": true
+            }
+          ],
+          "events": [
+            { "timestamp": 112, "deltaTime": 35, "negativeEvent": 1, "recoveryFailure": 0.9 },
+            { "timestamp": 138, "deltaTime": 26, "negativeEvent": 1, "recoveryFailure": 0.8 },
+            { "timestamp": 205, "deltaTime": 67, "negativeEvent": 0.5, "recoveryFailure": 0.3 }
+          ],
+          "assumptions": [
+            {
+              "name": "Mid lurk always forces rotation",
+              "assumptionWeight": 0.65,
+              "failureProbability": 0.5,
+              "cascadeFactor": 1.3
+            },
+            {
+              "name": "Trade spacing remains intact on low buy",
+              "assumptionWeight": 0.55,
+              "failureProbability": 0.4,
+              "cascadeFactor": 1.1
+            }
+          ]
+        },
+        "c9-2": {
+          "decisions": [
+            {
+              "id": "c9-2-d1",
+              "timestamp": 48,
+              "round": 3,
+              "decisionType": "Entry timing",
+              "contextSummary": "Hit site on first smoke",
+              "probabilityOfSuccess": 0.57,
+              "reward": 1.2,
+              "volatility": 0.55,
+              "fragility": 0.6,
+              "pressure": 0.35,
+              "riskCost": 0.42,
+              "alignedWithPlan": true
+            },
+            {
+              "id": "c9-2-d2",
+              "timestamp": 121,
+              "round": 5,
+              "decisionType": "Solo dry swing",
+              "contextSummary": "Swung alone without trade setup",
+              "probabilityOfSuccess": 0.29,
+              "reward": 1.4,
+              "volatility": 0.85,
+              "fragility": 0.75,
+              "pressure": 0.9,
+              "riskCost": 0.8,
+              "alignedWithPlan": false
+            },
+            {
+              "id": "c9-2-d3",
+              "timestamp": 260,
+              "round": 11,
+              "decisionType": "Hold discipline",
+              "contextSummary": "Played contact and waited for swing pair",
+              "probabilityOfSuccess": 0.64,
+              "reward": 1.0,
+              "volatility": 0.35,
+              "fragility": 0.45,
+              "pressure": 0.6,
+              "riskCost": 0.25,
+              "alignedWithPlan": true
+            }
+          ],
+          "events": [
+            { "timestamp": 121, "deltaTime": 73, "negativeEvent": 1, "recoveryFailure": 0.85 },
+            { "timestamp": 260, "deltaTime": 139, "negativeEvent": 0.4, "recoveryFailure": 0.2 }
+          ],
+          "assumptions": [
+            {
+              "name": "First contact always converts into site",
+              "assumptionWeight": 0.6,
+              "failureProbability": 0.45,
+              "cascadeFactor": 1.1
+            }
+          ]
+        },
+        "c9-3": {
+          "decisions": [
+            {
+              "id": "c9-3-d1",
+              "timestamp": 70,
+              "round": 4,
+              "decisionType": "Smoke timing",
+              "contextSummary": "Refreshed smoke before cross",
+              "probabilityOfSuccess": 0.7,
+              "reward": 0.9,
+              "volatility": 0.25,
+              "fragility": 0.35,
+              "pressure": 0.4,
+              "riskCost": 0.15,
+              "alignedWithPlan": true
+            },
+            {
+              "id": "c9-3-d2",
+              "timestamp": 150,
+              "round": 7,
+              "decisionType": "Over-rotate",
+              "contextSummary": "Rotated off sound cue without confirmation",
+              "probabilityOfSuccess": 0.38,
+              "reward": 1.0,
+              "volatility": 0.6,
+              "fragility": 0.65,
+              "pressure": 0.75,
+              "riskCost": 0.5,
+              "alignedWithPlan": false
+            }
+          ],
+          "events": [
+            { "timestamp": 150, "deltaTime": 80, "negativeEvent": 0.8, "recoveryFailure": 0.6 }
+          ],
+          "assumptions": [
+            {
+              "name": "Audio cue implies full commit",
+              "assumptionWeight": 0.55,
+              "failureProbability": 0.5,
+              "cascadeFactor": 1.2
+            }
+          ]
+        },
+        "c9-4": {
+          "decisions": [
+            {
+              "id": "c9-4-d1",
+              "timestamp": 90,
+              "round": 4,
+              "decisionType": "Anchor discipline",
+              "contextSummary": "Stayed on site until second contact",
+              "probabilityOfSuccess": 0.68,
+              "reward": 0.9,
+              "volatility": 0.3,
+              "fragility": 0.4,
+              "pressure": 0.45,
+              "riskCost": 0.18,
+              "alignedWithPlan": true
+            }
+          ],
+          "events": [],
+          "assumptions": []
+        },
+        "c9-5": {
+          "decisions": [
+            {
+              "id": "c9-5-d1",
+              "timestamp": 175,
+              "round": 8,
+              "decisionType": "Utility trade",
+              "contextSummary": "Traded utility to secure space",
+              "probabilityOfSuccess": 0.6,
+              "reward": 1.0,
+              "volatility": 0.4,
+              "fragility": 0.5,
+              "pressure": 0.55,
+              "riskCost": 0.32,
+              "alignedWithPlan": true
+            }
+          ],
+          "events": [],
+          "assumptions": []
+        },
+        "g2-1": { "decisions": [], "events": [], "assumptions": [] },
+        "g2-2": { "decisions": [], "events": [], "assumptions": [] },
+        "g2-3": { "decisions": [], "events": [], "assumptions": [] },
+        "g2-4": { "decisions": [], "events": [], "assumptions": [] },
+        "g2-5": { "decisions": [], "events": [], "assumptions": [] }
+      }
+    }
+  ]
+}

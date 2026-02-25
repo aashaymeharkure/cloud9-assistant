@@ -1,0 +1,582 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&family=Oswald:wght@500;700&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0A1128;
+  /* Deep Navy */
+  color: #E0E0E0;
+  font-family: 'Inter', sans-serif;
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  height: 100%;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(0, 200, 255, 0.05) 0%, transparent 60%);
+}
+
+.loading-screen {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0A1128;
+  color: #00C8FF;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+}
+
+/* HEADER */
+.app-header {
+  flex: 0 0 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(10, 17, 40, 0.8);
+  backdrop-filter: blur(10px);
+  z-index: 10;
+}
+
+.logo {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2rem;
+  color: white;
+  letter-spacing: 4px;
+}
+
+.subtitle {
+  font-size: 0.7rem;
+  color: #00C8FF;
+  letter-spacing: 2px;
+  margin-top: -5px;
+}
+
+.user-profile {
+  font-size: 0.8rem;
+  color: #888;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.online-dot {
+  color: #00faa0;
+}
+
+/* DASHBOARD GRID */
+.dashboard-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 280px 1fr 300px;
+  /* 3 Columns */
+  gap: 30px;
+  padding: 30px 40px;
+  overflow-y: auto;
+}
+
+.col-left,
+.col-center,
+.col-right {
+  display: flex;
+  flex-direction: column;
+}
+
+.col-center {
+  /* Main focus area */
+}
+
+/* ==============================
+   GameSense OS (decision volatility)
+   ============================== */
+
+.gs-loading {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #00C8FF;
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 1px;
+}
+
+.gs-dashboard,
+.gs-page {
+  min-height: 100vh;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(0, 200, 255, 0.05) 0%, transparent 60%);
+}
+
+.gs-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 22px;
+  background: rgba(10, 17, 40, 0.8);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+}
+
+.gs-title {
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 2px;
+  font-size: 1.4rem;
+  color: #ffffff;
+}
+
+.gs-subtitle {
+  margin-top: 2px;
+  font-size: 0.75rem;
+  color: #00C8FF;
+  letter-spacing: 1px;
+}
+
+.gs-nav {
+  display: flex;
+  gap: 12px;
+}
+
+.gs-navLink {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-size: 0.85rem;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.gs-navLink:hover {
+  border-color: rgba(0, 200, 255, 0.35);
+}
+
+.gs-main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  padding: 18px 22px;
+}
+
+.gs-context {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(10, 17, 40, 0.65);
+  border-radius: 16px;
+  padding: 14px 14px;
+}
+
+.gs-contextRow {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 10px;
+  padding: 8px 8px;
+  border-radius: 10px;
+}
+
+.gs-contextLabel {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.8rem;
+}
+
+.gs-contextValue {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.gs-indicators {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.gs-stability {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.gs-stabilityLabel {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.gs-stabilityTier {
+  margin-top: 6px;
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 1px;
+  font-size: 1.2rem;
+}
+
+.gs-stabilityConfidence {
+  margin-top: 6px;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.gs-pressure {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.gs-pressureLabel {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.gs-pressureValue {
+  margin-top: 6px;
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 1px;
+  font-size: 1.2rem;
+}
+
+.gs-nodes {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(10, 17, 40, 0.65);
+  border-radius: 16px;
+  padding: 14px;
+}
+
+.gs-sectionTitle {
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 1px;
+  color: #00C8FF;
+  margin-bottom: 6px;
+}
+
+.gs-sectionHint {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 12px;
+}
+
+.gs-teams {
+  display: grid;
+  gap: 16px;
+}
+
+.gs-teamName {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 8px;
+}
+
+.gs-nodeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.gs-node {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+  padding: 12px 12px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.gs-node:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.gs-nodePulse {
+  position: absolute;
+  inset: -30px;
+  opacity: 0.15;
+  animation: gs-pulse 1200ms ease-in-out infinite;
+}
+
+@keyframes gs-pulse {
+  0% { transform: scale(0.92); opacity: 0.10; }
+  50% { transform: scale(1.02); opacity: 0.18; }
+  100% { transform: scale(0.92); opacity: 0.10; }
+}
+
+.gs-nodeCore {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  margin-right: 8px;
+}
+
+.gs-nodeLabel {
+  display: block;
+  margin-top: 6px;
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.gs-nodeSubLabel {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.gs-nodeLinks {
+  display: block;
+  margin-top: 10px;
+}
+
+.gs-nodeLink {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.75rem;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 4px 8px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.gs-nodeLink:hover {
+  border-color: rgba(0, 200, 255, 0.35);
+}
+
+/* Explorer */
+.gs-explorer {
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(10, 17, 40, 0.92);
+  backdrop-filter: blur(10px);
+}
+
+.gs-explorer--panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: min(460px, 92vw);
+  z-index: 50;
+}
+
+.gs-explorer--page {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+}
+
+.gs-explorerHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 14px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.gs-explorerTitle {
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.gs-explorerSubtitle {
+  margin-top: 2px;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.gs-close {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.gs-explorerBody {
+  padding: 14px;
+  height: calc(100vh - 64px);
+  overflow: auto;
+}
+
+.gs-explorer--page .gs-explorerBody {
+  height: auto;
+  overflow: visible;
+}
+
+.gs-card {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 16px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.gs-row {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 10px;
+  align-items: start;
+  margin-top: 10px;
+}
+
+.gs-label {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.gs-value {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.gs-select {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(10, 17, 40, 0.8);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.gs-formula {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.gs-formulaStep {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 14px;
+  padding: 10px;
+}
+
+.gs-formulaStep--final {
+  border-color: rgba(0, 200, 255, 0.3);
+}
+
+.gs-formulaLabel {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.gs-formulaValue {
+  margin-top: 6px;
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 0.5px;
+  font-size: 1.2rem;
+}
+
+.gs-formulaOp {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.gs-formulaActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.gs-button {
+  border: 1px solid rgba(0, 200, 255, 0.35);
+  background: rgba(0, 200, 255, 0.08);
+  color: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.gs-muted {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.gs-timeline {
+  display: block;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(0, 0, 0, 0.16);
+}
+
+.gs-timelineHint {
+  margin-top: 6px;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.gs-cascadeNodes {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.gs-cascadeNode {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+  color: rgba(255, 255, 255, 0.9);
+  border-radius: 999px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.gs-cascadeNode.is-active {
+  border-color: rgba(255, 77, 77, 0.55);
+}
+
+.gs-cascadeNode.is-selected {
+  border-color: rgba(0, 200, 255, 0.45);
+}
+
+.gs-cascadeArrow {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.gs-cascadeExplain {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.gs-verdict {
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 0.3px;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 10px;
+}
+
+.gs-action {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 200, 255, 0.25);
+  background: rgba(0, 200, 255, 0.06);
+}
+
+.gs-list {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+
+.gs-macroRow {
+  margin-top: 12px;
+}
+
+.gs-macroLabel {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.gs-macroValue {
+  margin-top: 6px;
+  color: rgba(255, 255, 255, 0.9);
+}
